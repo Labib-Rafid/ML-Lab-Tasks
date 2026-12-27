@@ -1,0 +1,14 @@
+# Dataset files
+Projects/PDFormer-Reproduction/data/
+
+# Jupyter generated files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.virtual_documents/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Environment
+.venv/
