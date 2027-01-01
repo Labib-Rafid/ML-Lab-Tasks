@@ -10,10 +10,12 @@
 
 ## Reproduced Papers
 
-1. **Title:** PAPER_1_TITLE
-   **DOI:** PAPER_1_DOI
+1. **Title:** M3-Net: A Cost-Effective Graph-Free MLP-Based Model for Traffic Prediction 
 
-2. **Title:** PDFormer: Propagation Delay-Aware Dynamic Long-Range Transformer for Traffic Flow Prediction
+
+   **DOI:** https://doi.org/10.48550/arXiv.2508.08543
+
+3. **Title:** PDFormer: Propagation Delay-Aware Dynamic Long-Range Transformer for Traffic Flow Prediction
 
 
    **DOI:** https://doi.org/10.1609/aaai.v37i4.25556
